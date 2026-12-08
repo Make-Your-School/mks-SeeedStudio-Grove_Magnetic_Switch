@@ -1,3 +1,5 @@
+// minimal Beispiel für den Magnet Schalter.
+// für eine Anleitung schaue in die readme.md Datei.
 
 /*******************************************************************************/
 
