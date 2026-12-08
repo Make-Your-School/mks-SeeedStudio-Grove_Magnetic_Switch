@@ -21,12 +21,13 @@ void setup() {
     delay(500);
     Serial.println("Grove_Magnetic_Switch_minimal.ino");
 
+    // der Schalter ist ein Eingang, die LED ein Ausgang
     pinMode(schalterPin, INPUT);
     pinMode(ledPin, OUTPUT);
 }
 
 void loop() {
-    // HIGH bedeutet: Magnet erkannt
+    // lese den Pin: HIGH oder LOW. HIGH bedeutet: Magnet erkannt
     bool istMagnetDa = digitalRead(schalterPin) == HIGH;
     // die LED zeigt an, ob ein Magnet in der Nähe ist
     digitalWrite(ledPin, istMagnetDa);
