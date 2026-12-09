@@ -19,7 +19,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Magnetic_Switch_minimal.ino");
+    Serial.println("Magnetschalter-minimal.ino");
 
     // der Schalter ist ein Eingang, die LED ein Ausgang
     pinMode(schalterPin, INPUT);
