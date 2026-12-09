@@ -1,5 +1,6 @@
 // minimal Beispiel für den Magnet Schalter.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Magnetic_Switch
 
 // Pin, an dem der Magnet Schalter angeschlossen ist
 const int schalterPin = 2;
